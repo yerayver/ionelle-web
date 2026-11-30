@@ -40,7 +40,7 @@ footer a{color:inherit}
 <main>
   <nav><a href="/">← Ionelle</a><a href="/en/privacy/" hreflang="en" lang="en">English</a></nav>
   <h1>Política de privacidad</h1>
-  <p class="meta">Versión 22 de noviembre de 2026</p>
+  <p class="meta">Versión 30 de noviembre de 2026</p>
   <p class="notice"><strong>Pendiente de revisión legal.</strong> Este texto aún no lo ha revisado un asesor legal y puede cambiar antes del lanzamiento público.</p>
 <h2>En resumen</h2>
   <ul>
@@ -70,7 +70,7 @@ footer a{color:inherit}
   <p>Solo si aceptas en la app (puedes cambiarlo cuando quieras en Ajustes &gt; Privacidad), Ionelle envía datos a <strong>Google Firebase</strong>, que los trata por encargo nuestro:</p>
   <div class="card">
     <h3>Firebase Crashlytics (informes de fallos)</h3>
-    <p>Cuando la app falla: la traza del fallo, el estado de la app en ese momento, datos del dispositivo (por ejemplo, modelo y versión de Android) y un identificador aleatorio de la instalación. Se conservan <strong>90 días</strong>; después Google empieza a borrarlos de sus sistemas.</p>
+    <p>Cuando la app falla: la traza del fallo, el estado de la app en ese momento, datos del dispositivo (por ejemplo, modelo y versión de Android) y dos identificadores aleatorios de la instalación (el de Crashlytics y el de Firebase Installations). Además, Firebase Sessions envía métricas de las sesiones de uso de la app. Los informes se conservan <strong>90 días</strong>; después Google empieza a borrarlos de sus sistemas.</p>
   </div>
   <div class="card">
     <h3>Google Analytics for Firebase (estadísticas de uso)</h3>
@@ -86,6 +86,19 @@ footer a{color:inherit}
   <h2>Compras y suscripciones</h2>
   <p>Las suscripciones se compran y se pagan con <strong>Google Play</strong>, que trata tus datos de pago según la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>. No recibimos los datos de tu tarjeta ni de tu cuenta de pago. Ionelle consulta a Google Play si tienes una suscripción activa y guarda solo lo indicado arriba, en el móvil. <strong>Base legal:</strong> el contrato de suscripción. Las condiciones están en los <a href="/terms/">términos de uso</a>.</p>
 
+  <h2>Componentes de terceros (SDK)</h2>
+  <p>Esta es la lista completa de componentes de terceros de Ionelle que pueden tratar datos; es la misma que usamos para la sección de seguridad de los datos de Google Play. El resto de componentes (interfaz, almacenamiento en el móvil y similares) no recogen datos por sí mismos.</p>
+  <div class="table"><table>
+    <tr><th>SDK</th><th>Para qué</th><th>Cuándo</th></tr>
+    <tr><td>Google Mobile Ads SDK (AdMob)</td><td>Mostrar y medir anuncios y prevenir el fraude (ver Anuncios).</td><td>Solo en la versión gratuita y después del consentimiento. Todavía no está activo. Premium no lo carga.</td></tr>
+    <tr><td>Google User Messaging Platform (UMP)</td><td>Pedirte el consentimiento para los anuncios y guardar tu elección en el móvil.</td><td>Solo en la versión gratuita, antes de cualquier anuncio. Todavía no está activo.</td></tr>
+    <tr><td>Google Analytics for Firebase</td><td>Estadísticas de uso.</td><td>Solo si aceptas las estadísticas. Todavía no está activo.</td></tr>
+    <tr><td>Firebase Crashlytics (con Firebase Installations y Firebase Sessions)</td><td>Informes de fallos y métricas de sesión.</td><td>Solo si aceptas las estadísticas. Todavía no está activo.</td></tr>
+    <tr><td>Google Play Billing Library</td><td>Comprar Premium y comprobar tu suscripción. Los pagos los procesa Google Play.</td><td>Solo al comprar o consultar Premium.</td></tr>
+    <tr><td>Bibliotecas de soporte de Firebase y Google Play services</td><td>Las necesitan los SDK anteriores; nuestro código no las usa directamente.</td><td>Van con los SDK anteriores.</td></tr>
+    <tr><td>Shizuku API</td><td>Modo avanzado: comunicarse con la app Shizuku de tu propio móvil. No envía datos fuera del móvil.</td><td>Solo si activas el modo avanzado.</td></tr>
+  </table></div>
+
   <h2>Quién recibe datos y dónde</h2>
   <ul>
     <li><strong>Google (Firebase)</strong>, como encargado del tratamiento, solo si aceptas las estadísticas.</li>
@@ -96,9 +109,11 @@ footer a{color:inherit}
 
   <h2>Cómo borrar tus datos y tus derechos</h2>
   <ul>
-    <li>Los datos del móvil se borran al desinstalar Ionelle o con Ajustes de Android &gt; Apps &gt; Ionelle &gt; Almacenamiento &gt; Borrar datos. Si usas el modo avanzado, deshaz antes sus cambios desde el registro: borrar los datos no los revierte (ver <a href="/cannot/">lo que Ionelle no puede hacer</a>, punto 16).</li>
+    <li><strong>Borrarlo todo desde la app:</strong> en Ionelle, Ajustes &gt; Datos &gt; <strong>Borrar todos los datos de Ionelle</strong> (también está en Ajustes &gt; Privacidad). Antes de confirmar te muestra qué se borra y qué no. Borra todo lo que Ionelle guarda en el móvil: tu histórico de batería y de cargas, los informes y los logros; tus ajustes, los perfiles y avisos de carga y tus decisiones sobre estadísticas y anuncios (la app vuelve a preguntarlas); los archivos de la papelera de Ionelle y su acceso a las carpetas que elegiste; y la copia que guarda Ionelle de tu estado Premium. Después, Ionelle se abre como el primer día. No se puede deshacer.</li>
+    <li>No se borran: tu suscripción de Google Play (no se cancela; cómo cancelarla está en los <a href="/terms/">términos de uso</a>), lo que ya recibieron los servicios de Google, los permisos que diste a Ionelle en Android ni tus archivos fuera de la papelera de Ionelle.</li>
+    <li>Para borrar también lo que las librerías de Google guardan dentro de la app, desinstala Ionelle o usa «Borrar almacenamiento» en la información de la app Ionelle, en los ajustes de Android. Si usas el modo avanzado, deshaz antes sus cambios desde el registro: borrar los datos no los revierte (ver <a href="/cannot/">lo que Ionelle no puede hacer</a>, punto 16).</li>
     <li>Para dejar de enviar estadísticas e informes de fallos, desactívalo en Ionelle, en Ajustes &gt; Privacidad.</li>
-    <li>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirar tu consentimiento, escribiendo a <a href="mailto:soporte@ionelle.com">soporte@ionelle.com</a>. Ionelle no tiene cuentas: los datos enviados a Firebase solo llevan un identificador aleatorio de la instalación y, mientras la app no te permita incluirlo en tu petición, no podemos localizarlos. Los informes de fallos se borran solos a los 90 días y los datos por usuario de las estadísticas, a los 2 meses.</li>
+    <li>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirar tu consentimiento, escribiendo a <a href="mailto:soporte@ionelle.com">soporte@ionelle.com</a>. Ionelle no tiene cuentas: los datos enviados a Firebase solo llevan identificadores aleatorios de la instalación y, mientras la app no te permita incluirlo en tu petición, no podemos localizarlos. Los informes de fallos se borran solos a los 90 días y los datos por usuario de las estadísticas, a los 2 meses.</li>
     <li>Los datos que recoge el SDK de anuncios los trata Google y no pasan por nosotros, así que no podemos borrarlos; usa los controles de Google y de Android (restablecer o eliminar el ID de publicidad evita asociar datos nuevos a ese ID, pero no borra lo ya recogido).</li>
     <li>Puedes reclamar ante la <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.</li>
   </ul>
